@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://inverter-bk1.pages.dev/sitemap.xml
